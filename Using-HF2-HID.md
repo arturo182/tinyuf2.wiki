@@ -4,12 +4,12 @@ One big advantage with HID compared to MSC is that it usually doesn't require pr
 
 HF2 HID support is enabled by default, configured with `HF2_USE_HID`.
 
-[hf2-rs](https://github.com/jacobrosenthal/hf2-rs) is a hf2 cli written in rust that works with TinyUF2.
+[hf2-cli](https://github.com/jacobrosenthal/hf2-rs/tree/master/hf2-cli) is a hf2 cli written in rust that works with TinyUF2.
 
 To use it, first install rust and cargo. Then you can install it using:
 
 ```
-cargo install cargo-hf2
+cargo install hf2-cli
 ```
 
 `hf2-cli` supports flashing binary files to any specified address. VID and PID have to be explicitly passed in the command line. To flash a binary `test.bin` at `0x6000C000`:
